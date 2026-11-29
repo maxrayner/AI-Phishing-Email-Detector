@@ -19,6 +19,7 @@ Neural Network
 - predict() (will use the trained model to predict if the email is likely a phishing attempt)
 - saveModel() (save the weights, biases and any other information related to the model to a csv file)
 - loadModel() (will extract the weights, biases and any other information related to the model to a csv file)
+- sigmoid()
 
 OCR + Features
 - extractText() (will extract the text from the screenshot/image)
@@ -30,3 +31,22 @@ Evaluation
 
 Program
 - main() (will incorporate all of the other functions)
+
+Features:
+-  Urgent language (compare with a dictionary)
+-  Credential requests (same as above)
+-  Links
+-  Threat language (blocked, suspended etc)
+-  Exclamation marks (signals urgency)
+-  Capital words
+-  Word count (phishing emails normally short)
+-  (maybe eventually add something that can evaluate the link that they send to see if there are any obvious tampers)
+
+i1 = urgent
+i2 = credentials
+i3 = links
+i4 = threats
+i5 = exclamations
+i6 = capitals
+i7 = wordcount
+
