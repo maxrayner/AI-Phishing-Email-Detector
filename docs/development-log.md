@@ -1,1 +1,19 @@
+# Development Log 
+
+### 23/11/2026
+
+Created repository with structured sections. Roughly planned the design of the project and created needed files/folders. 
+Researched into neural networks and functions relating to that
+- ReLu (Rectified Linear Unit)
+- Sigmoid
+Learned about hidden layers and how they are trained to hold different weights and biases and compared at the end
+
+### 29/11/2026
+
+Created rough training data (subject to change) and also started programming the network, data and model files. 
+Programmed the sigmoid function along with the training data extraction in data.py and model extraction in model.py
+Learned about the csv library and the methods that come with it (DictReader, nextline, etc)
+
+I also researched into neural network structures and learnt about MLP (Multi Layer Perceptron) which consists for 1-2 hidden layers with around 16-512 neurons each using ReLu activations. Decided to start with a simple version having 7 input neurons with a hidden layer consisting of 6 neurons feeding into an output.
+(7 -> 6 -> 1)
 
